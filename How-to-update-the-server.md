@@ -20,7 +20,7 @@ Here, I will teach you how to update the meteor app in the right way.
 
 10. tar -xf themia.co.tar.gz
 
-11. cd bundle/program/servers
+11. cd bundle/programs/server
 
 12. npm install
 
